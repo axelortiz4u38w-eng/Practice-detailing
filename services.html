@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Elite Detailing</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            background-image: linear-gradient(135deg, #1a1a1a 25%, transparent 25%), linear-gradient(225deg, #1a1a1a 25%, transparent 25%), linear-gradient(45deg, #1a1a1a 25%, transparent 25%), linear-gradient(315deg, #1a1a1a 25%, #0d0d0d 25%);
+            background-position: 40px 0, 40px 0, 0 0, 0 0;
+            background-size: 80px 80px;
+            color: #ffffff;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            color: #b3b3b3;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            width: 100%;
+        }
+        .service-card {
+            background: linear-gradient(145deg, #1f1f1f, #141414);
+            border: 1px solid #2d2d2d;
+            border-radius: 24px;
+            padding: 30px;
+            text-align: left;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin: 15px 0;
+        }
+        .btn-container {
+            margin-top: 40px;
+            display: flex;
+            gap: 15px;
+        }
+        .back-btn {
+            display: inline-block;
+            background: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+        .book-btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #0d0d0d;
+            border: 2px solid #ffffff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <h1>Select a Service</h1>
+    <p class="subtitle">Premium detailing packages tailored for your vehicle.</p>
+    
+    <div class="grid">
+        <div class="service-card">
+            <h3>Standard Wash</h3>
+            <p>Complete exterior hand wash, wheel cleaning, and tire shine.</p>
+            <div class="price">$50</div>
+        </div>
+        <div class="service-card">
+            <h3>Full Interior Detail</h3>
+            <p>Deep vacuum, steam cleaning, leather conditioning, and odor removal.</p>
+            <div class="price">$150</div>
+        </div>
+        <div class="service-card">
+            <h3>The Elite Package</h3>
+            <p>Full interior detail plus exterior wax, paint correction, and engine bay clean.</p>
+            <div class="price">$300</div>
+        </div>
+    </div>
+
+    <div class="btn-container">
+        <a href="booking.html" class="book-btn">Book Now &rarr;</a>
+        <a href="index.html" class="back-btn">&larr; Go Back</a>
+    </div>
+</body>
+</html>
